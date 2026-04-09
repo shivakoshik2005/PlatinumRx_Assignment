@@ -5,6 +5,8 @@ This repository showcases data analysis skills through:
 - **Python utility functions** for string/time manipulation.
 - **SQL analytical queries** on clinic sales and hotel booking datasets using SQLite.
 - **Excel spreadsheet** for ticket management system analysis.
+https://docs.google.com/spreadsheets/d/11Xvkn8BySN1JF51bIfvWh-RTP9dht_YwbiNnQBEykJY/edit?usp=sharing
+
 
 Perfect for demonstrating data processing, querying, and visualization basics.
 
